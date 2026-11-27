@@ -60,3 +60,6 @@ Open `http://localhost:5173`. Demo credentials are available via both the login 
 cp .env.example .env
 docker compose up --build -d
 ```
+<img width="1920" height="1555" alt="Screenshot 2026-11-13 121308" src="https://github.com/user-attachments/assets/adac49cb-bce6-43b4-863c-8bd0320308d9" />
+
+<img width="1920" height="2025" alt="Screenshot 2026-11-13 121034" src="https://github.com/user-attachments/assets/538f97b1-ec7c-4544-9abc-900d74bc61ac" />
